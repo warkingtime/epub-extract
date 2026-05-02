@@ -1,0 +1,26 @@
+[project]
+name = "epub-extract"
+version = "0.1.0"
+description = "Extract text from EPUB files with multiple format options."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "ebooklib>=0.20",
+    "lxml>=6.1.0",
+    "markitdown>=0.1.5",
+    "mypy>=1.20.2",
+    "ruff>=0.15.12",
+    "typer>=0.25.1",
+    "rich>=15.0.0",
+]
+
+[project.scripts]
+epub-extract = "epub_extract.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
